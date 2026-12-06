@@ -17,7 +17,6 @@ The project runs a lightweight HTTP mock backend on `0.0.0.0:5000` inside a back
 
 * `backend_1.0.py` — Flask routes, atomic JSON persistence helpers, and the Tkinter desktop application.
 * `README.md` — Project documentation and setup notes.
-* `.gitignore` — Ignores Python artifacts, virtual environments, and local runtime database files.
 * `LICENSE` — MIT license file.
 
 ## Requirements
